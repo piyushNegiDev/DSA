@@ -28,27 +28,28 @@ var reverseKGroup = function(head, k) {
             temp = next;
         }
 
-        return {s:prev, e:start};
+        return prev
     }
 
-    let newHead = null;
     let dummy = new ListNode(head, null);
     let prev = dummy;
 
     while(current) {
-        count++;
+        count++;   
+        let next = current.next;
+
         if(count === k) {
-            let next = current.next;
             current.next = null;
-            let {s, e} = reverse(start);
-            prev.next = s;
-            prev = e;
+
+            let newHead = reverse(start);
+            prev.next = newHead;
+            prev = start;
+
             start = next;
-            current = next;
             count = 0;
-        } else {
-            current = current.next;
-        }
+        } 
+
+        current = next;
     }
 
     prev.next = start;
