@@ -12,31 +12,23 @@
  * @return {_Node}
  */
 var copyRandomList = function(head) {
-    if (!head) return null;
+    let map = new Map();
+    let temp = head;
 
-    let current = head;
-    while(current) {
-        let node = new _Node(current.val, current.next, null);
-        current.next = node;
-        current = current.next.next;
+    while(temp) {
+        let newNode = new _Node(temp.val, null, null);
+        map.set(temp, newNode);
+        temp = temp.next;
+    }  
+
+    temp = head;
+
+    while(temp) {
+        let copyNode = map.get(temp);
+        copyNode.next = map.get(temp.next) || null;
+        copyNode.random = map.get(temp.random) || null;
+        temp = temp.next;
     }
 
-    current = head;
-    while(current) {
-        current.next.random = current.random?.next || null;
-        current = current.next.next;
-    }
-
-    let dummy = new _Node(-1, head.next, null);
-    let res = dummy.next;
-    current = head;
-    while(current) {
-        current.next = current.next?.next || null;
-        res.next = res.next?.next || null;
-
-        current = current.next;
-        res = res.next;
-    }
-
-    return dummy.next;
+    return map.get(head);
 };
