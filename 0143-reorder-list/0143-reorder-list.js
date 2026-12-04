@@ -10,25 +10,41 @@
  * @return {void} Do not return anything, modify head in-place instead.
  */
 var reorderList = function(head) {
-    let current = head;
+    if(!head.next || !head.next.next) return head;
 
+    let slow = head;
+    let fast = head;
+
+    while(fast.next && fast.next.next) {
+        slow = slow.next;
+        fast = fast.next.next;
+    }
+
+    let secondHead = slow.next;
+    slow.next = null
+    let current = secondHead;
+    let prev = null;
+
+    
     while(current) {
-        let temp = current;
+        let next = current.next;
+        current.next = prev;
+        prev = current;
+        current = next;
+    }
 
-        while(temp.next?.next) {
-            temp = temp.next;
-        }
+    let first = head;
+    let second = prev;
 
-        let currentNext = current.next;
+    while(second) {
+        let firstNext = first.next;
+        let secondNext = second.next;
 
-        if(current !== temp) {
-            let tempNext = temp.next;
-            temp.next = null;
-            current.next = tempNext;
-            tempNext.next = currentNext;
-        }
+        first.next = second;
+        second.next = firstNext;
 
-        current = currentNext;
+        first = firstNext;
+        second = secondNext;
     }
 
     return head;
