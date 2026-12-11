@@ -10,14 +10,14 @@
  */
 var Solution = function(head) {
     this.head = head;
-    // this.arr = [];  
+    this.arr = [];  
 
     let len = 0;
     let current = head;
 
     while(current) {
         len++;
-        // this.arr.push(current.val);
+        this.arr.push(current.val);
         current = current.next;
     }
 
@@ -28,17 +28,17 @@ var Solution = function(head) {
  * @return {number}
  */
 Solution.prototype.getRandom = function() {
-    let random = Math.floor(Math.random() * this.len) + 1;
-    // return this.arr[random];
+    let random = Math.floor(Math.random() * this.len);
+    return this.arr[random];
 
-    let len = 0;
-    let current = this.head;
+    // let len = 0;
+    // let current = this.head;
 
-    while(current) {
-        len++;
-        if(len === random) return current.val;
-        current = current.next;
-    }
+    // while(current) {
+    //     len++;
+    //     if(len === random) return current.val;
+    //     current = current.next;
+    // }
 };
 
 /** 
