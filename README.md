@@ -189,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/piyushNegiDev/DSA/tree/master/0268-missing-number) |
 | [0282-expression-add-operators](https://github.com/piyushNegiDev/DSA/tree/master/0282-expression-add-operators) |
 | [0367-valid-perfect-square](https://github.com/piyushNegiDev/DSA/tree/master/0367-valid-perfect-square) |
+| [0382-linked-list-random-node](https://github.com/piyushNegiDev/DSA/tree/master/0382-linked-list-random-node) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/piyushNegiDev/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/piyushNegiDev/DSA/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/piyushNegiDev/DSA/tree/master/0628-maximum-product-of-three-numbers) |
@@ -759,6 +760,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0203-remove-linked-list-elements](https://github.com/piyushNegiDev/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/piyushNegiDev/DSA/tree/master/0206-reverse-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/piyushNegiDev/DSA/tree/master/0328-odd-even-linked-list) |
+| [0382-linked-list-random-node](https://github.com/piyushNegiDev/DSA/tree/master/0382-linked-list-random-node) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/piyushNegiDev/DSA/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/piyushNegiDev/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/piyushNegiDev/DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -795,4 +797,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/piyushNegiDev/DSA/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+## Reservoir Sampling
+|  |
+| ------- |
+| [0382-linked-list-random-node](https://github.com/piyushNegiDev/DSA/tree/master/0382-linked-list-random-node) |
+## Randomized
+|  |
+| ------- |
+| [0382-linked-list-random-node](https://github.com/piyushNegiDev/DSA/tree/master/0382-linked-list-random-node) |
 <!---LeetCode Topics End-->
