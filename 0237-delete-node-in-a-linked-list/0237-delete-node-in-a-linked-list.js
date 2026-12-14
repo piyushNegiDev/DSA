@@ -10,14 +10,6 @@
  * @return {void} Do not return anything, modify node in-place instead.
  */
 var deleteNode = function(node) {
-    let current = node;
-    let prev = null;
-
-    while(current.next) {
-        prev = current;
-        current.val = current.next.val;
-        current = current.next;
-    }
-
-    prev.next = null;
+    node.val = node.next.val;
+    node.next = node.next.next;
 };
