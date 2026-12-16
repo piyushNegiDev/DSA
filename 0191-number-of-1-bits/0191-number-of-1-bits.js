@@ -3,12 +3,12 @@
  * @return {number}
  */
 var hammingWeight = function(n) {
-    let ans = 0;
+    let cnt = 0;
 
-    while(n > 0) {
-        ans += n & 1;
-        n = n >> 1;
-    } 
+    while(n) {
+        n = n & (n - 1);
+        cnt++;
+    }
 
-    return ans;
+    return cnt;
 };
