@@ -3,17 +3,17 @@
  * @return {number[]}
  */
 var singleNumber = function(nums) {
-    nums.sort((a, b) => a - b);
-    let ans = [];
+    let xor = 0;
 
-    for(let i = 0; i < nums.length - 1; i += 2) {
-        if(nums[i] !== nums[i + 1]) {
-            ans.push(nums[i]);
-            i -= 1;
-        }
+    for(let i = 0; i < nums.length; i++) xor ^= nums[i];
+
+    let rightMost = (xor & xor - 1) ^ xor;
+    let b1 = 0, b2 = 0;
+
+    for(let i = 0; i < nums.length; i++) {
+        if(nums[i] & rightMost) b1 ^= nums[i];
+        else b2 ^= nums[i]; 
     }
 
-    if(ans.length === 1) ans.push(nums[nums.length - 1]);
-
-    return ans;
+    return [b1, b2];
 };
